@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.venv/
+venv/
+.env
+
+# OS
+.DS_Store
+Thumbs.db
+
+# App output
+logs/
+runs/
+*.png
+*.csv
+*.json
+
+# Tools
+.ipynb_checkpoints/
+.mypy_cache/
+.pytest_cache/
+
